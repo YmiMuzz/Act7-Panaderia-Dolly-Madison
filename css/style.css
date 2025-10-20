@@ -1,0 +1,147 @@
+body {
+    font-family: sans-serif;
+    
+}
+
+.navbar {
+    background-color: #f8e9d2 !important;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.navbar-brand, .nav-link {
+    color: #8B4513 !important;
+    font-weight: 500;
+}
+
+.nav-link:hover {
+    color: #654321 !important;
+}
+
+.logo {
+    width: 60px;
+    height: auto;
+}
+
+.inicio {
+    background: url('../images/headerIA.png') center/cover; /*center/cover imagen centrada y al 100*/
+    height: 100vh;
+    position: relative;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.contenido-header {
+    position: relative;
+}
+
+.contenido-header h1 {
+    font-size: 3rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
+
+}
+
+.contenido-header p {
+    font-size: 1.3rem;
+    margin-bottom: 1.5rem;
+}
+
+/*Algunos de Bootstrap*/
+.carousel-img {
+    height: 90vh;
+    object-fit: cover;
+}
+
+.carousel-caption {
+    background: rgba(0,0,0,0.5);
+    border-radius: 10px;
+    padding: 2rem;
+}
+
+.carousel-caption h1 {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
+}
+
+.carousel-caption p {
+    font-size: 1.2rem;
+    margin-bottom: 1.5rem;
+}
+
+.btnChairo {
+    background-color: #8B4513;
+    color: #ffffff;
+    border-radius: 25px;
+    padding: 0.5rem 1.5rem;
+    border: none;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.btnChairo:hover {
+    background-color: #654321;
+    color: #ffffff;
+    transform: translateY(-2px);
+}
+
+
+.bg-crema { /*para la mayoria de secciones*/
+    background-color: #f8e9d2;
+}
+
+.textCafe {
+    color: #8B4513;
+}
+
+
+.card {
+    transition: transform 0.3s ease;
+    border: none;
+    border-radius: 15px;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+footer {
+      background: #000000;
+      padding: 10px;
+      text-align: center;
+      color: #aaa;
+    }
+
+    /*Responsivo*/
+
+@media (max-width: 768px) { /*De tablets para abajo*/
+    .inicio {
+        height: 70vh;
+    }
+
+    .contenido-header h1 {
+        font-size: 2rem;
+    }
+
+    .contenido-header p {
+        font-size: 1rem;
+    }
+
+    .carousel-img {
+        height: 60vh;
+    }
+    
+    .carousel-caption h1 {
+        font-size: 1.8rem;
+    }
+    
+    .carousel-caption p {
+        font-size: 1rem;
+    }
+    
+    .logo {
+        width: 50px;
+    }
+}

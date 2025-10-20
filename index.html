@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-light"> <!--light o dark-->
+    <div class="container">
+      <a class="navbar-brand" href="#">
+        <img src="images/logoPan.png" alt="Panadería" class="logo me-2">
+        Panadería Dolly Madison
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#productos">Productos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#visitanos">Visítanos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#galeria">Galería</a></li>
+          <li class="nav-item"><a class="btn btnChairo ms-2" href="#">Ordenar</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  
+  <header id="inicio" class="inicio d-flex align-items-center justify-content-center text-center">
+    <div class="overlay"></div>
+    <div class="contenido-header">
+      <h1>Recién Horneado, ¡Solo para ti!</h1>
+      <p>Pan artesanal y postres frescos cada día</p>
+      <a href="#productos" class="btn btnChairo btn-lg">Ver más</a>
+    </div>
+  </header>
+
+  <section id="productos" class="py-5 bg-crema">
+    <div class="container">
+      <h2 class="text-center mb-5">Nuestros Productos</h2>
+      
+      <div class="row g-4">
+        <div class="col-md-4 text-center">
+          <div class="card h-100 border-0 shadow-sm">
+            <img src="images/panArtesano.png" class="card-img-top w-50 mx-auto mt-3" alt="">
+            <div class="card-body">
+              <h5 class="textCafe">Pan Artesanal</h5>
+              <p>Pan fresco, crujiente por fuera y suave por dentro.</p>
+              <a href="#" class="btn btnChairo">Ver más</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4 text-center"> <!--solo 4 columnas de 12-->
+          <div class="card h-100 border-0 shadow-sm">
+            <img src="images/dulcePast.png" class="card-img-top w-50 mx-auto mt-3" alt="Postres">
+            <div class="card-body">
+              <h5 class="text-brown">Postres Dulces</h5>
+              <p>Una dulce experiencia en cada bocado.</p>
+              <a href="#" class="btn btnChairo">Ver más</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4 text-center">
+          <div class="card h-100 border-0 shadow-sm">
+            <img src="images/chocoCake.png" class="card-img-top w-50 mx-auto mt-3" alt="Pasteles">
+            <div class="card-body">
+              <h5 class="text-brown">Pasteles</h5>
+              <p>Diseñados para tus momentos especiales.</p>
+              <a href="#" class="btn btnChairo">Ver más</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!--Component para acordeon-->
+  </section>
+  
+  
+   <section class="py-5">
+    <div class="container">
+      <h2 class="text-center mb-4">Nuestro Catálogo</h2> <!--mb para margen inf-->
+      <div class="accordion accordion-flush" id="accordionCatalogo">
+    
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" 
+                    data-bs-target="#flush-collapseOne" aria-expanded="false" aria-controls="flush-collapseOne">
+            Galletas 
+            </button>
+          </h2>
+          <div id="flush-collapseOne" class="accordion-collapse collapse" data-bs-parent="#accordionCatalogo">
+            <div class="accordion-body">
+              <div class="row text-center align-items-center">
+                <div class="col-md-4 mb-3">
+                  <img src="images/galleta1.jpg" class="img-fluid w-75 rounded shadow-sm" alt="Galleta de Chocolate">
+                  <p class="mt-2 small text-brown fw-bold">Galleta clasica</p>
+                </div>
+                <div class="col-md-4 mb-3">
+                  <img src="images/galleta2.jpg" class="img-fluid w-75 rounded shadow-sm" alt="Galleta de Vainilla">
+                  <p class="mt-2 small text-brown fw-bold">Galletas linzer</p>
+                </div>
+                <div class="col-md-4 mb-3">
+                  <img src="images/galleta3.jpg" class="img-fluid w-75 rounded shadow-sm" alt="Galleta de Mantequilla">
+                  <p class="mt-2 small text-brown fw-bold">Macarons</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" 
+                    data-bs-target="#flush-collapseTwo" aria-expanded="false" aria-controls="flush-collapseTwo">
+            Pasteles especiales
+            </button>
+          </h2>
+          <div id="flush-collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionCatalogo">
+            <div class="accordion-body">
+              <div class="row text-center align-items-center">
+                <div class="col-md-4 mb-3">
+                  <img src="images/cake1.jpg" class="img-fluid w-75 rounded shadow-sm" alt="Pastel de Chocolate">
+                  <p class="mt-2 small text-brown fw-bold">Pastel vintage</p>
+                </div>
+                <div class="col-md-4 mb-3">
+                  <img src="images/cake2.jpg" class="img-fluid w-75 rounded shadow-sm" alt="Pastel de Vainilla">
+                  <p class="mt-2 small text-brown fw-bold">Pastel de crema</p>
+                </div>
+                <div class="col-md-4 mb-3">
+                  <img src="images/cake3.jpg" class="img-fluid w-75 rounded shadow-sm" alt="Pastel de Fresa">
+                  <p class="mt-2 small text-brown fw-bold">Pastel personalizado</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+<!-- NOTA TAREA: BUSCAR MEJORES IMAGENEEES-->
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" 
+                    data-bs-target="#flush-collapseThree" aria-expanded="false" aria-controls="flush-collapseThree">
+            Pan Dulce
+            </button>
+          </h2>
+          <div id="flush-collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionCatalogo">
+            <div class="accordion-body">
+              <div class="row text-center align-items-center">
+                <div class="col-md-4 mb-3">
+                  <img src="images/pan1.jpg" class="img-fluid w-75 rounded shadow-sm" alt="Concha">
+                  <p class="mt-2 small text-brown fw-bold">Rosquillas / Donas</p>
+                </div>
+                <div class="col-md-4 mb-3">
+                  <img src="images/pan2.jpg" class="img-fluid w-75 rounded shadow-sm" alt="Cuernito">
+                  <p class="mt-2 small text-brown fw-bold">Conchas</p>
+                </div>
+                <div class="col-md-4 mb-3">
+                  <img src="images/pan3.jpg" class="img-fluid w-75 rounded shadow-sm" alt="Oreja">
+                  <p class="mt-2 small text-brown fw-bold">Rollos</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    </section>
+
+  <section id="visitanos" class="py-5">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-md-6">
+          <h2 class="mb-4">Visítanos!</h2>
+          <p class="lead mb-4">Ven a conocernos y descubre el aroma de lo recién horneado. Te esperamos con pan caliente, café y mucha dulzura.</p>
+          <a href="#" class="btn btnChairo">Cómo llegar</a>
+        </div>
+        <div class="col-md-6">
+          <img src="images/panaderia.jpg" class="img-fluid rounded shadow" alt="Nuestra panadería">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="galeria" class="py-5 bg-crema">
+    <div class="container">
+      <h2 class="text-center mb-4">Galería</h2>
+      <div id="carouselPanaderia" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner rounded shadow">
+          <div class="carousel-item active">
+            <img src="images/panArtesano.png" class="d-block w-100" alt="Pan recién horneado">
+          </div>
+          <div class="carousel-item">
+            <img src="images/chocoCake.png" class="d-block w-100" alt="Nuestros productos">
+          </div>
+          <div class="carousel-item">
+            <img src="images/pastelitoSquare.png" class="d-block w-100" alt="Decoración de pasteles">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+   <footer>
+    <p>&copy; 2025 Dolly Madison Bakery</p>
+    <nav>
+    <hr>
+    <a href="https://www.facebook.com/" target="_blank">
+        <i class="fab fa-facebook"></i>
+    </a>
+    <a href="https://www.instagram.com/" target="_blank">
+        <i id="IG" class="fab fa-instagram"></i>
+    </a>
+   
+</nav>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
